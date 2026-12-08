@@ -204,9 +204,8 @@ if __name__ == "__main__":
     -email: TheirLawyer@hotmail.com
     
         designed/engineered with the law in mind an "eng legis"
-        mind. We wish for dedication, commitment and 
-    
-    We enforce and embrace bonafide innovation, if you wish to contribute you may make a request to access our private repositories at:
+        mind. We wish for dedication, commitment and we enforce and embrace bonafide innovation,
+        if you wish to contribute you may make a request to access our private repositories at:
     
         ######################################
         ##    github.com/TheirLawyer         #
@@ -230,16 +229,11 @@ if __name__ == "__main__":
     just use the contacts infra.
     
     CONTACTS:
-    
-    for technical concerns:
-    -email:     our@engineer.com
-    -Instagram: @ourengineer
-    
     for goverment solutions, implementations and partnerships
-    -email: goverment@contrator.net
+        -email: govs@contrator.net
     
     for legal compliance:
-    -email: jurisprudence@dr.com
+        -email: jurisprudence@dr.com
     
     Social Media{
         X:          @TheirLawyer
@@ -260,3 +254,8 @@ if __name__ == "__main__":
     }
     
 ------------------------------------------------------------
+
+
+
+
+"""

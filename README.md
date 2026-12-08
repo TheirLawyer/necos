@@ -1,4 +1,3 @@
-# NECOS
 NEURAL COMMANDS "NECOS"
 =================================================================================================================
                                     SOME THEORY AND HISTORY 
@@ -44,9 +43,9 @@ Let's be on the same page for etymology is to debut when introduce industry stan
 ------------------------------------------------------------------------------------------------
 ========================== G    L   O   S   S   A   R   Y ======================================
 ------------------------------------------------------------------------------------------------
-1)Systemic Algoritmia: this defined as the sequetial trigerring of NECOs in mind.
+1)Systemic Algoritmia: this defined as the sequential triggering of NECOs in mind.
 
-2)Toxic Systemic Algoritmia: this defined as a true finding of a history of willfully trigerring
+2)Toxic Systemic Algoritmia: this defined as a true finding of a history of willfully triggering
   NECOs classified spoilers or "Bad C". Terror PER SE.
 
 3)Mutant: The evolution of the homosaphiens erectus, exposefactum "mutatis mutando". A Global Order.
@@ -58,11 +57,11 @@ Let's be on the same page for etymology is to debut when introduce industry stan
                                                                
 5)Symbians: Two or more animas sharing thoughts.
 
-6)Bad Symbian: A parasite that feeds of others intellect, opresses it's victim and often
+6)Bad Symbian: A parasite that feeds of others intellect, oppresses it's victim and often
   deprives it's victim from it's own identity, voice prints or often miss identified with a mutant. 
-  The fact that a person became a mutant doens't make this person a "Bad Symbian" 
+  The fact that a person became a mutant doesn't make this person a "Bad Symbian" 
 
-7)Transmutophobia: The fear of issueing the NECO::Transmute
+7)Transmutophobia: The fear of issuing the NECO::Transmute
 
 8)DoloIncongruent: The act of not being cohesive between your mind and your actions.
  It is not only an act of defrauding others, but also, defrauding yourself. Actodoloincongruencia
@@ -72,10 +71,10 @@ Let's be on the same page for etymology is to debut when introduce industry stan
 ------------------------------------------------------------------------------------------------------
 If any has any add-ons to this glossary of terms, feel free to contribute. 
 After the Recommandos, NECO::The Command Recommand Command "CORECO" war former executives attempted
-to use a counter intelligence, opression and predomiance. They react #Mabume
-What evolved from something controlled ecountered a maze in switching the faithful execution of a bening NECO.
+to use a counter intelligence, oppression and predominance. They react #Mabume
+What evolved from something controlled encountered a maze in switching the faithful execution of a benign NECO.
 
-A consequent social phenomena that needed research was the missuse INTEL PHONETICS ill will soul hungry 
+A consequent social phenomena that needed research was the misuse INTEL PHONETICS ill will soul hungry 
 or power and fast to make their riches at any cost, stole the lead on the project. The war of the words begun.
 Their motives were lucrandi and felonicus. The evil intent of wanting to be the only Mutant and monopolize all
 The now D-classy info aloud us those "That Served in Silence" to speak of our journey. As of today 2026 still
@@ -89,25 +88,25 @@ To understand a war is to win with that whom defeated, but innocent blood shed l
 claimed to be the "predominant breed" added the social trend of following a pre installed by defult in minds, what
 is an ideology. I found it oxymoronic to give support to "classicist separatist" A new spoiler begun trending which 
 followed studied patterns in modern forms of terrorism. I adopted the mindset that we CAN'T be The United States of America
-if we were promulgating separatism and the NECO::seed dissension between "x" & "y" let "x" be a nation and "y" be anothe 
+if we were promulgating separatism and the NECO::seed dissension between "x" & "y" let "x" be a nation and "y" be another 
 nation. International Adverse Political Climate. The Sediments were all connected by a clever weaver a master mind criminal plot
-just fairness, seeking impartial and unbiased judgement for the cases was a challege in finding the right magistrates
+just fairness, seeking impartial and unbiased judgement for the cases was a challenge in finding the right magistrates
 for the cases. Toddlers got d-raged it was traumatizing.  
 
 Despite me manhandling our problems and dealing with the issues, I found a little support from the intl community.
 They made us earn the follows on social media and hearts. I'll update the script every now and then. I'm still in a
-"red room" in a political arena settleing for the "Humanitarian Affairs"
+"red room" in a political arena settling for the "Humanitarian Affairs"
 
 
 Other correlated subjects in matter studied "impulse driven" minds by broadcasting "stimulus censori"
 The process bombards the sensorineural, fishing for a reaction when testing if someone is "impulse driven",
-"Inertia in crime scenes", "Involutary Acoustics", "Routines, Traffick heatwaves and Optics"
+"Inertia in crime scenes", "Involutary Acoustics", "Routines, Traffic heatwaves and Optics"
 Keep in touch if you wish to leearn more of these topics.
 --------------------------------------------------------------------------------------------------
 =========================-- C . U . D . L . E . S --==============================================
 ==============Community Unified Delegation Law Enforcement Strategy===============================
 --------------------------------------------------------------------------------------------------
-Some general house annoucements: Some NECOS as of today's Gregorian Calendar date 12/8/2026 
+Some general house announcements: Some NECOS as of today's Gregorian Calendar date 12/8/2026 
 --------------------------------------------------------------------------------------------------
 
 Don't forget to be aware DO NOT USE A NECO IF YOU DON'T KNOW WHAT IT ACTUALLY DOES, TRIGGERS OR IF IT BACKFIRES.
@@ -117,20 +116,20 @@ Even if it's your own voice inside your mind, one could emulate your own voice f
 Identify attacker, don't be short tempered, have patience. If you are under attack, use phrase: Please bare with us
 if it takes a bit. Please report bad symbian, neural-toxicity contact us if you need help. We are at service and commitment of
 vouching for peace in our communities. We are a sovereign county. The jurisdiction is lethal approach the dooms and hollows of our
-humble town with respect, honor and caution. Deliver death to those that have trangressed upon lethal causes. As Executive Orders
+humble town with respect, honor and caution. Deliver death to those that have transgressed upon lethal causes. As Executive Orders
 from the White House have reinstated capital punishment nation wide. If resprouting patterns in lex occur contact us.
 Don't forget to discern and differentiate. Remember THE FACT THAT IS POSSIBLE TO SCIENCE, DOESN'T MEAN THAT IS GOOD FOR MANKIND.
 Apply Imperative Affirmative Executive Action. 
-Acknowledging, that expostfactum your studies grants the leway 
+Acknowledging, that expostfactum your studies grants the leeway 
 able to use the word "willfully" as the fact solidifies. You become a fully developed mind. 
-Identify spoilers, identify targets and victims people expossed to the tampering ends reporting 
+Identify spoilers, identify targets and victims people exposed to the tampering ends reporting 
                                         psy._.harm 
 It's imperative to make minor tweeks to your workflow and implement a NECO verificator
 to be on the sure side that you are not being used as accessory for terror or cooperating
 in another criminal like activities.
 
 Adopt the life MOJO recommended:  "Good thoughts are good for the environment"
-                                                            -Algie Booshelves
+                                                            -Gant
                                                             
 see Gantie C.I.A 2015 "Modern Forms of Terrorism" 
 [DLTI] De la Torre International-Herrera 2018 "The Environmental Impact of Thoughts"
